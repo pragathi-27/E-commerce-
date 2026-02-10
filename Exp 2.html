@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Colorful E-Commerce Website</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #fbc2eb, #a6c1ee);
+}
+
+/* Header */
+header {
+    background: #ff6f61;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Navigation */
+nav {
+    background: #2c3e50;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+}
+nav ul li a {
+    color: white;
+    padding: 15px 20px;
+    text-decoration: none;
+    display: block;
+}
+nav ul li a:hover {
+    background: #34495e;
+}
+
+/* Layout */
+main {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Main Section */
+section {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    flex: 3;
+}
+
+/* Aside */
+aside {
+    background: #ffeaa7;
+    padding: 20px;
+    border-radius: 10px;
+    flex: 1;
+}
+
+/* Figure */
+figure {
+    text-align: center;
+}
+figure img {
+    width: 60%;
+    max-width: 250px;
+    border-radius: 10px;
+}
+figcaption {
+    margin-top: 10px;
+    font-style: italic;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+th, td {
+    border: 2px solid #333;
+    padding: 10px;
+    text-align: center;
+}
+thead {
+    background: #ff7675;
+    color: white;
+}
+tfoot {
+    background: #dfe6e9;
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    background: #2d3436;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header id="home">
+    <h1>🛒E-Commerce Store</h1>
+    <p>Shop Smart • Shop Colorful</p>
+</header>
+
+<!-- Internal Navigation -->
+<nav>
+<ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#featured">Featured</a></li>
+    <li><a href="#products">Products</a></li>
+    <li><a href="#offers">Offers</a></li>
+</ul>
+</nav>
+
+<main>
+
+<!-- Main Content -->
+<section id="featured">
+    <h2>🌟 Featured Product</h2>
+
+    <!-- Figure with Image -->
+    <figure>
+        <img src="headphone.jpeg">
+        <img src="watch.jpeg">
+        <img src="shoe.jpeg">
+        <figcaption>Smart Watch – Available in Multiple Colors</figcaption>
+    </figure>
+
+    <!-- Product Table -->
+    <section id="products">
+        <h2>🧾 Product List</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Product</th>
+                    <th>Category</th>
+                    <th>Price ($)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Smart Watch</td>
+                    <td>Electronics</td>
+                    <td>120</td>
+                </tr>
+                <tr>
+                    <td>Wireless Headphones</td>
+                    <td>Accessories</td>
+                    <td>85</td>
+                </tr>
+                <tr>
+                    <td>Running Shoes</td>
+                    <td>Fashion</td>
+                    <td>60</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="3">All prices include tax</td>
+                </tr>
+            </tfoot>
+        </table>
+    </section>
+</section>
+
+<!-- Aside Section -->
+<aside id="offers">
+    <h2>🔥 Special Offers</h2>
+    <ul>
+        <li>🎉 20% off on Electronics</li>
+        <li>🚚 Free Shipping above $100</li>
+        <li>🎁 Buy 1 Get 1 on Accessories</li>
+    </ul>
+</aside>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 My E-Commerce Store</p>
+</footer>
+
+</body>
+</html>

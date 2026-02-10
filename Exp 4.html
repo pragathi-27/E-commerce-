@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DOM Color Changer</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        button {
+            padding: 10px 15px;
+            margin: 5px;
+            cursor: pointer;
+        }
+
+        input {
+            padding: 8px;
+            margin-top: 10px;
+        }
+
+        #colorDisplay {
+            margin-top: 20px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>DOM-Based Color Changer</h2>
+
+    <!-- Predefined color buttons -->
+    <button class="colorBtn" onclick="changeColor('red')">Red</button>
+    <button class="colorBtn" onclick="changeColor('blue')">Blue</button>
+    <button class="colorBtn" onclick="changeColor('green')">Green</button>
+
+    <br><br>
+
+    <!-- Custom color input -->
+    <input type="text" id="colorInput" placeholder="Enter color name or hex">
+    <button onclick="applyCustomColor()">Apply Color</button>
+
+    <br><br>
+
+    <!-- Reset button -->
+    <button onclick="resetColor()">Reset</button>
+
+    <!-- Display current color -->
+    <div id="colorDisplay">Current Background Color: None</div>
+
+    <script>
+        function changeColor(color) {
+            document.body.style.backgroundColor = color;
+            document.getElementById("colorDisplay").innerText =
+                "Current Background Color: " + color;
+
+            disableButtons();
+        }
+
+        function applyCustomColor() {
+            const color = document.getElementById("colorInput").value;
+            document.body.style.backgroundColor = color;
+            document.getElementById("colorDisplay").innerText =
+                "Current Background Color: " + color;
+
+            disableButtons();
+        }
+
+        function disableButtons() {
+            const buttons = document.querySelectorAll(".colorBtn");
+            buttons.forEach(btn => btn.disabled = true);
+        }
+
+        function resetColor() {
+            document.body.style.backgroundColor = "white";
+            document.getElementById("colorDisplay").innerText =
+                "Current Background Color: None";
+            document.getElementById("colorInput").value = "";
+
+            const buttons = document.querySelectorAll(".colorBtn");
+            buttons.forEach(btn => btn.disabled = false);
+        }
+    </script>
+
+</body>
+</html>
